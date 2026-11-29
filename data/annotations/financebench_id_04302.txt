@@ -1,0 +1,130 @@
+ID: financebench_id_04302
+
+COMPANY:
+Nike
+
+QUESTION:
+We need to calculate a reasonable approximation (or exact number if possible) of a financial metric. Basing your judgment by information plainly provided in the statement of income, what is Nike's three year average of cost of goods sold as a % of revenue from FY2016 to FY2018? Answer in units of percents and round to one decimal place.
+
+EXPECTED ANSWER:
+55.1%
+
+JUSTIFICATION:
+The metric in question was calculated using other simpler metrics. The various simpler metrics (from the current and, if relevant, previous fiscal year(s)) used were:
+
+Metric 1: Cost of goods sold. This metric was located in the 10K as a single line item named: Cost of sales.
+
+Metric 2: Total revenue. This metric was located in the 10K as a single line item named: Revenues.
+
+FINANCIAL EVIDENCE:
+Table of Contents
+NIKE, Inc. Consolidated Statements of Income
+ 
+ 
+ 
+Year Ended May 31,
+(In millions, except per share data)
+ 
+2018
+ 
+2017
+ 
+2016
+Revenues
+ $
+36,397
+ $
+34,350 $
+32,376
+Cost of sales
+ 
+20,441
+ 
+19,038 
+17,405
+Gross profit
+ 
+15,956
+ 
+15,312 
+14,971
+Demand creation expense
+ 
+3,577
+ 
+3,341 
+3,278
+Operating overhead expense
+ 
+7,934
+ 
+7,222 
+7,191
+Total selling and administrative expense
+ 
+11,511
+ 
+10,563 
+10,469
+Interest expense (income), net
+ 
+54
+ 
+59 
+19
+Other expense (income), net
+ 
+66
+ 
+(196) 
+(140)
+Income before income taxes
+ 
+4,325
+ 
+4,886 
+4,623
+Income tax expense
+ 
+2,392
+ 
+646 
+863
+NET INCOME
+ $
+1,933
+ $
+4,240 $
+3,760
+ 
+ 
+ 
+ 
+Earnings per common share:
+ 
+ 
+ 
+Basic
+ $
+1.19
+ $
+2.56 $
+2.21
+Diluted
+ $
+1.17
+ $
+2.51 $
+2.16
+ 
+ 
+ 
+ 
+Dividends declared per common share
+ $
+0.78
+ $
+0.70 $
+0.62
+The accompanying Notes to the Consolidated Financial Statements are an integral part of this statement.
+44
