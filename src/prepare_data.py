@@ -64,6 +64,66 @@ def inspect_data():
     print(df.iloc[0]["evidence"][0]["evidence_text"][:1000])
 
 
+
+def prepare_dataset():
+    processed_dir = ROOT / "data" / "processed"
+    processed_dir.mkdir(parents=True, exist_ok=True)
+
+    df = pd.read_json(
+        RAW_DIR / FILES[0], lines=True
+    )
+
+    # Select numerical reasoning questions
+    numerical = df[
+        df["question_reasoning"] == "Numerical reasoning"
+    ].copy()
+
+    # Select a reproducible comparison group
+    extraction = df[
+        df["question_reasoning"] == "Information extraction"
+    ].sample(n=7, random_state=42).copy()
+
+    selected = pd.concat(
+        [numerical, extraction],
+        ignore_index=True
+    )
+
+    # Combine supporting evidence into one field
+    selected["context"] = selected["evidence"].apply(
+        lambda items: "\n\n".join(
+            item["evidence_text"] for item in items
+        )
+    )
+
+    columns = [
+        "financebench_id",
+        "company",
+        "doc_name",
+        "question_type",
+        "question_reasoning",
+        "question",
+        "answer",
+        "justification",
+        "context"
+    ]
+
+    selected = selected[columns]
+
+    output_path = processed_dir / "benchmark.jsonl"
+
+    selected.to_json(
+        output_path,
+        orient="records",
+        lines=True,
+        force_ascii=False
+    )
+
+    print("\nDataset preparation complete")
+    print("Total questions:", len(selected))
+    print(selected["question_reasoning"].value_counts())
+    print("Saved to:", output_path)
+
+
 if __name__ == "__main__":
     download_data()
-    inspect_data()
+    prepare_dataset()
