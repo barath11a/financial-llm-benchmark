@@ -32,6 +32,7 @@ Instructions:
     {{"metric": "<name>", "year": <fiscal year>, "value": <number>, "unit": "<e.g. USD millions>"}}
   ],
   "formula": "<formula using the operand names>",
+  "calculation": "<the same formula with the numbers plugged in, using only numbers and + - * / ( )>",
   "final_answer": <number only, no units or symbols>,
   "answer_unit": "<e.g. USD millions, percent, ratio, days>"
 }}
