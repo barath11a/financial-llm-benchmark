@@ -47,12 +47,27 @@ def answer_correct(pred, rec):
     if pred is None:
         return False, False
     exp = rec["expected_value"]
-    d = rec.get("rounding_decimals")
-    d = 2 if d is None else int(d)
-    strict = round(pred, d) == round(exp, d) or close(pred, exp, rel=0.01)
-    any_scale = strict or any(close(pred * f, exp, rel=0.01)
+    d = decimals(rec)
+    strict = matches(pred, exp, d)
+    any_scale = strict or any(matches(pred * f, exp, d)
                               for f in (100, 0.01, 1000, 0.001))
     return strict, any_scale
+
+
+def matches(a, b, d):
+    """Equal after rounding to d decimals, or within 1%."""
+    return round(a, d) == round(b, d) or close(a, b, rel=0.01)
+
+
+def decimals(rec):
+    d = rec.get("rounding_decimals")
+    return 2 if d is None else int(d)
+
+
+def arith_consistent(calc, pred, d):
+    """The model's own calculation matches its final answer, allowing for
+    a percent/ratio switch and for the answer being rounded to d decimals."""
+    return any(matches(calc * f, pred, d) for f in (1, 100, 0.01))
 
 
 def context_numbers(text):
@@ -107,9 +122,11 @@ def score_file(path, refs):
         strict, any_scale = answer_correct(pred, rec)
 
         exp_ops = rec["expected_operands"]
+        # abs(): the reference stores outflows (e.g. capex) as negatives,
+        # models usually report them as positive amounts
         matched = sum(
-            any(close(to_millions(o["value"], o.get("unit")),
-                      to_millions(e["value"], e.get("unit"))) for o in ops)
+            any(close(abs(to_millions(o["value"], o.get("unit"))),
+                      abs(to_millions(e["value"], e.get("unit")))) for o in ops)
             for e in exp_ops)
         nums = context_numbers(rec["context"])
         hallucinated = sum(not in_context(o["value"], nums) for o in ops)
@@ -119,7 +136,7 @@ def score_file(path, refs):
             calc = eval_formula(parsed.get("formula"), ops)
         consistent = None
         if calc is not None and pred is not None:
-            consistent = any(close(calc * f, pred, rel=0.01) for f in (1, 100, 0.01))
+            consistent = arith_consistent(calc, pred, decimals(rec))
 
         rows.append({
             "run": path.stem,

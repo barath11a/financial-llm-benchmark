@@ -38,3 +38,34 @@ def test_grounding_helpers():
     assert in_context(6.489, nums)        # billions vs millions
     assert not in_context(7000, nums)
     assert to_millions(629551, "USD thousands") == 629.551
+
+
+def test_any_scale_after_rounding():
+    # -1.53% as a ratio is -0.0153, which rounds to the expected -0.02
+    strict, any_scale = answer_correct(-1.53, rec(-0.02))
+    assert not strict and any_scale
+
+
+def test_arith_consistent_rounded_answer():
+    from src.evaluate import arith_consistent
+    assert arith_consistent(0.1839, 0.2, 1)        # answer rounded to 1 decimal
+    assert arith_consistent(0.0543, 5.43, 2)       # ratio vs percent
+    assert not arith_consistent(0.1839, 0.4, 1)
+
+
+def test_operand_sign_ignored(tmp_path):
+    import json
+    from src.evaluate import score_file
+    ref = {"financebench_id": "x", "company": "C", "evaluation_type": "calculation",
+           "expected_value": 9068, "rounding_decimals": 0, "context": "11512 2763 (5207)",
+           "expected_operands": [{"value": 11512, "unit": "USD millions"},
+                                 {"value": 2763, "unit": "USD millions"},
+                                 {"value": -5207, "unit": "USD millions"}]}
+    row = {"financebench_id": "x", "parsed": {"final_answer": 9068, "calculation": "11512 + 2763 - 5207",
+           "operands": [{"metric": "a", "value": 11512, "unit": "USD millions"},
+                        {"metric": "b", "value": 2763, "unit": "USD millions"},
+                        {"metric": "c", "value": 5207, "unit": "USD millions"}]}}
+    p = tmp_path / "run.jsonl"
+    p.write_text(json.dumps(row) + "\n")
+    (r,) = score_file(p, {"x": ref})
+    assert r["n_matched_operands"] == 3 and r["arith_consistent"]
