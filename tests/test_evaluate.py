@@ -69,3 +69,9 @@ def test_operand_sign_ignored(tmp_path):
     p.write_text(json.dumps(row) + "\n")
     (r,) = score_file(p, {"x": ref})
     assert r["n_matched_operands"] == 3 and r["arith_consistent"]
+
+
+def test_any_scale_does_not_forgive_thousands():
+    # 12.645 vs 12,645 is not a percent/decimal slip; it must not get credit
+    assert answer_correct(12.645, rec(12645, 0)) == (False, False)
+    assert answer_correct(12645000, rec(12645, 0)) == (False, False)

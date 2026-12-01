@@ -43,14 +43,13 @@ def close(a, b, rel=0.005):
 
 def answer_correct(pred, rec):
     """(strict, any_scale): strict = right as written; any_scale = right after
-    fixing a percent/decimal or thousands/millions mix-up."""
+    fixing a percent/decimal mix-up (x100 or x0.01)."""
     if pred is None:
         return False, False
     exp = rec["expected_value"]
     d = decimals(rec)
     strict = matches(pred, exp, d)
-    any_scale = strict or any(matches(pred * f, exp, d)
-                              for f in (100, 0.01, 1000, 0.001))
+    any_scale = strict or any(matches(pred * f, exp, d) for f in (100, 0.01))
     return strict, any_scale
 
 

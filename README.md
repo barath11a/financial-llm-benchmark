@@ -53,7 +53,7 @@ Of the 50 questions, 39 are scored (`calculation` or `extraction`). The 11 quali
 | Metric | How it is computed |
 | --- | --- |
 | `answer_accuracy` | The final answer equals the reference after rounding to the question's `rounding_decimals`, or is within 1% |
-| `answer_accuracy_any_scale` | Also counts answers that are off only by ×100 or ×1000, such as 0.308 for 30.8% |
+| `answer_accuracy_any_scale` | Also counts answers that are off only by ×100 (percent vs. ratio), such as 0.308 for 30.8% |
 | `operand_grounding` | Share of reference operands the model used, after converting thousands/millions/billions and ignoring sign |
 | `hallucination_rate` | Share of the model's operands that appear nowhere in the evidence text, at any scale |
 | `arith_consistency` | The model's `calculation` (or `formula`), recomputed in Python, matches its own final answer within 1% or after rounding; only over rows where it can be recomputed |
