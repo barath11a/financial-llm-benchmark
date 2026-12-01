@@ -51,7 +51,9 @@ class APILLM:
         )
         choice = r.choices[0]
         text = choice.message.content or ""
-        thinking = getattr(choice.message, "reasoning_content", None) or ""
+        # ARC returns reasoning as `reasoning`; other servers use `reasoning_content`
+        thinking = (getattr(choice.message, "reasoning", None)
+                    or getattr(choice.message, "reasoning_content", None) or "")
         return {
             "model": self.model_name,
             "response": text.strip(),
