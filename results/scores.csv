@@ -1,0 +1,196 @@
+run,financebench_id,company,evaluation_type,parsed_ok,truncated,pred,expected,answer_correct,answer_correct_any_scale,n_expected_operands,n_matched_operands,all_operands_grounded,n_model_operands,n_hallucinated_operands,arith_checkable,arith_consistent,completion_tokens,duration_s
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04735,Adobe,calculation,True,False,0.66,0.66,True,True,2,2,True,2,0,True,True,390,2.462008237838745
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_07507,Adobe,calculation,True,False,65.4,65.4,True,True,2,2,True,2,0,True,True,433,2.977339267730713
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_02987,Activision Blizzard,calculation,True,False,24.26,24.26,True,True,3,3,True,3,0,True,True,529,3.4557712078094482
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_07966,Activision Blizzard,calculation,True,False,1.9,1.9,True,True,6,6,True,6,0,True,True,820,5.049485921859741
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03856,Adobe,calculation,True,False,0.83,0.83,True,True,2,2,True,2,0,True,True,514,3.4211392402648926
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_08135,Amazon,calculation,True,False,30.8,30.8,True,True,2,2,True,2,0,True,True,566,3.9444191455841064
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_06655,Amazon,calculation,True,False,93.86,93.86,True,True,5,5,True,5,0,True,True,848,5.57016396522522
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03069,AMD,calculation,True,False,4.1844,4.2,True,True,2,2,True,2,0,True,True,519,3.9097232818603516
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04254,American Water Works,calculation,True,False,1832.0,1832.0,True,True,2,2,True,2,0,True,True,196,1.2844679355621338
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_10420,AES Corporation,calculation,True,False,-1.42,-0.02,False,False,3,2,False,3,0,True,True,1245,9.43097996711731
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04660,Block,calculation,True,False,1.73,1.73,True,True,2,2,True,2,0,True,True,412,2.793705940246582
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_02608,Best Buy,calculation,True,False,2.8,2.8,True,True,6,6,True,6,0,True,True,1000,6.422902822494507
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03838,Block,calculation,True,False,101.5,101.5,True,True,2,2,True,2,0,True,True,505,3.5429630279541016
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_09724,Coca-Cola,calculation,True,False,39.7284,39.7,True,True,2,2,True,2,0,True,True,350,2.2690789699554443
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_10130,Corning,calculation,True,False,63.86,63.86,True,True,5,5,True,5,0,True,True,619,3.2978570461273193
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_06272,Coca-Cola,calculation,True,False,0.8,0.8,True,True,2,2,True,2,0,True,True,589,3.6725099086761475
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_05915,CVS Health,calculation,True,False,17.98,17.98,True,True,3,3,True,3,0,True,True,580,3.494889974594116
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03471,General Mills,calculation,True,False,0.68,0.68,True,True,2,2,True,2,0,True,True,368,2.049015760421753
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03473,Coca-Cola,calculation,True,False,1.46,0.01,False,True,3,2,False,3,0,True,True,1521,11.398627758026123
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04854,General Mills,calculation,True,False,3215.4,3215.0,True,True,2,2,True,2,0,True,True,250,1.4177708625793457
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_02981,Corning,calculation,True,False,10.3,10.3,True,True,6,6,True,6,0,True,True,1602,9.82950496673584
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_10136,General Mills,calculation,True,False,0.54,0.54,True,True,2,2,True,2,0,True,True,572,3.1398768424987793
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04412,Lockheed Martin,calculation,True,False,1.33,1.33,True,True,3,3,True,3,0,True,True,423,2.4947657585144043
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_10499,Kraft Heinz,calculation,True,False,6.25,6.25,True,True,3,3,True,3,0,True,True,521,3.071977138519287
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03031,Lockheed Martin,calculation,True,False,5818.0,5818.0,True,True,2,2,True,2,0,True,True,314,2.134658098220825
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03849,MGM Resorts,calculation,True,False,7.9,7.9,True,True,6,6,True,6,0,True,True,1024,6.1143481731414795
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04103,General Mills,calculation,True,False,-3.7,-3.7,True,True,8,8,True,8,0,True,True,2879,16.8162739276886
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03718,Lockheed Martin,calculation,True,False,0.4,0.4,True,True,2,2,True,2,0,True,True,1619,11.481698036193848
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04302,Nike,calculation,True,False,55.1,55.1,True,True,6,6,True,6,0,True,True,946,5.637739658355713
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04458,Netflix,calculation,True,False,5.4297,5.4,True,True,3,3,True,3,0,True,True,1058,7.140563011169434
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04080,Nike,calculation,True,False,3.46,3.46,True,True,3,3,True,3,0,True,True,482,3.0790138244628906
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03620,PepsiCo,calculation,True,False,9068.0,9068.0,True,True,3,3,True,3,0,True,True,474,2.729779005050659
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04481,PepsiCo,calculation,True,False,16.5235,16.5,True,True,3,3,True,3,0,True,True,601,4.006496906280518
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_06247,Walmart,calculation,True,False,42.69,42.69,True,True,5,5,True,5,0,True,True,630,3.7741000652313232
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_10285,Boeing,extraction,True,False,12645.0,12645.0,True,True,1,1,True,1,0,False,,174,1.2784969806671143
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04784,Walmart,calculation,True,False,0.2,0.2,True,True,4,4,True,4,0,True,True,883,5.695637941360474
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_04209,Costco,extraction,True,False,59268.0,59268.0,True,True,1,1,True,1,0,False,,290,2.390169858932495
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_03282,Netflix,extraction,True,False,5466.312,5466.0,True,True,1,1,True,1,0,True,True,325,2.68424391746521
+DeepSeek-V4.1-Flash-thinking-low_arc,financebench_id_06741,Walmart,calculation,True,False,6.2,6.2,True,True,9,9,True,9,0,True,True,1536,10.71165680885315
+DeepSeek-V4.1-Flash_arc,financebench_id_02987,Activision Blizzard,calculation,True,False,24.26,24.26,True,True,3,3,True,3,0,True,True,494,3.6415228843688965
+DeepSeek-V4.1-Flash_arc,financebench_id_04735,Adobe,calculation,True,False,0.66,0.66,True,True,2,2,True,2,0,True,True,564,4.556132078170776
+DeepSeek-V4.1-Flash_arc,financebench_id_07966,Activision Blizzard,calculation,True,False,1.9,1.9,True,True,6,6,True,6,0,True,True,984,7.150301933288574
+DeepSeek-V4.1-Flash_arc,financebench_id_03856,Adobe,calculation,True,False,0.83,0.83,True,True,2,2,True,2,0,True,True,515,11.076598644256592
+DeepSeek-V4.1-Flash_arc,financebench_id_07507,Adobe,calculation,True,False,65.4,65.4,True,True,2,2,True,2,0,True,True,632,12.116223335266113
+DeepSeek-V4.1-Flash_arc,financebench_id_08135,Amazon,calculation,True,False,30.8,30.8,True,True,2,2,True,2,0,True,True,338,2.5563948154449463
+DeepSeek-V4.1-Flash_arc,financebench_id_10420,AES Corporation,calculation,True,False,-1.42,-0.02,False,False,3,2,False,3,0,True,True,843,14.677402973175049
+DeepSeek-V4.1-Flash_arc,financebench_id_03069,AMD,calculation,True,False,4.1844,4.2,True,True,2,2,True,2,0,True,True,616,4.506941795349121
+DeepSeek-V4.1-Flash_arc,financebench_id_06655,Amazon,calculation,True,False,93.86,93.86,True,True,5,5,True,5,0,True,True,1207,17.125358819961548
+DeepSeek-V4.1-Flash_arc,financebench_id_04254,American Water Works,calculation,True,False,1832.0,1832.0,True,True,2,2,True,2,0,True,True,216,1.5384392738342285
+DeepSeek-V4.1-Flash_arc,financebench_id_04660,Block,calculation,True,False,1.73,1.73,True,True,2,2,True,2,0,True,True,648,4.8055291175842285
+DeepSeek-V4.1-Flash_arc,financebench_id_03838,Block,calculation,True,False,101.5,101.5,True,True,2,2,True,2,0,True,True,782,5.091384172439575
+DeepSeek-V4.1-Flash_arc,financebench_id_02608,Best Buy,calculation,True,False,2.8,2.8,True,True,6,6,True,6,0,True,True,1679,10.672363042831421
+DeepSeek-V4.1-Flash_arc,financebench_id_09724,Coca-Cola,calculation,True,False,39.73,39.7,True,True,2,2,True,2,0,True,True,612,3.962989091873169
+DeepSeek-V4.1-Flash_arc,financebench_id_03473,Coca-Cola,calculation,True,False,1.46,0.01,False,True,3,2,False,3,0,True,True,1042,7.083450078964233
+DeepSeek-V4.1-Flash_arc,financebench_id_10130,Corning,calculation,True,False,63.86,63.86,True,True,5,5,True,5,0,True,True,1098,6.787647008895874
+DeepSeek-V4.1-Flash_arc,financebench_id_02981,Corning,calculation,True,False,10.3,10.3,True,True,6,6,True,6,0,True,True,1204,7.256716966629028
+DeepSeek-V4.1-Flash_arc,financebench_id_05915,CVS Health,calculation,True,False,17.98,17.98,True,True,3,3,True,3,0,True,True,600,3.3290131092071533
+DeepSeek-V4.1-Flash_arc,financebench_id_03471,General Mills,calculation,True,False,0.68,0.68,True,True,2,2,True,2,0,True,True,410,2.408259868621826
+DeepSeek-V4.1-Flash_arc,financebench_id_04854,General Mills,calculation,True,False,3215.4,3215.0,True,True,2,2,True,2,0,True,True,502,3.331376791000366
+DeepSeek-V4.1-Flash_arc,financebench_id_10136,General Mills,calculation,True,False,0.54,0.54,True,True,2,2,True,2,0,True,True,583,3.347799777984619
+DeepSeek-V4.1-Flash_arc,financebench_id_06272,Coca-Cola,calculation,True,False,79.82,0.8,False,True,2,2,True,2,0,True,True,2111,15.556696891784668
+DeepSeek-V4.1-Flash_arc,financebench_id_10499,Kraft Heinz,calculation,True,False,6.25,6.25,True,True,3,3,True,3,0,True,True,537,3.131230115890503
+DeepSeek-V4.1-Flash_arc,financebench_id_03031,Lockheed Martin,calculation,True,False,5818.0,5818.0,True,True,2,2,True,2,0,True,True,278,1.8666350841522217
+DeepSeek-V4.1-Flash_arc,financebench_id_04412,Lockheed Martin,calculation,True,False,1.33,1.33,True,True,3,3,True,3,0,True,True,575,3.342217206954956
+DeepSeek-V4.1-Flash_arc,financebench_id_04103,General Mills,calculation,True,False,-3.7,-3.7,True,True,8,8,True,8,0,True,True,3188,18.40534996986389
+DeepSeek-V4.1-Flash_arc,financebench_id_03718,Lockheed Martin,calculation,True,False,0.4,0.4,True,True,2,2,True,2,0,True,True,1454,10.069978713989258
+DeepSeek-V4.1-Flash_arc,financebench_id_04080,Nike,calculation,True,False,3.46,3.46,True,True,3,3,True,3,0,True,True,366,2.263291835784912
+DeepSeek-V4.1-Flash_arc,financebench_id_03849,MGM Resorts,calculation,True,False,7.9,7.9,True,True,6,6,True,6,0,True,True,2269,13.189928770065308
+DeepSeek-V4.1-Flash_arc,financebench_id_03620,PepsiCo,calculation,True,False,9068.0,9068.0,True,True,3,3,True,3,0,True,True,408,2.370412826538086
+DeepSeek-V4.1-Flash_arc,financebench_id_04481,PepsiCo,calculation,True,False,16.52,16.5,True,True,3,3,True,3,0,True,True,672,3.814453601837158
+DeepSeek-V4.1-Flash_arc,financebench_id_04302,Nike,calculation,True,False,55.1,55.1,True,True,6,6,True,6,0,True,True,1945,12.887216329574585
+DeepSeek-V4.1-Flash_arc,financebench_id_04458,Netflix,calculation,True,False,5.43,5.4,True,True,3,3,True,3,0,True,True,2050,14.214569807052612
+DeepSeek-V4.1-Flash_arc,financebench_id_04784,Walmart,calculation,True,False,0.2,0.2,True,True,4,4,True,4,0,True,True,732,3.641352891921997
+DeepSeek-V4.1-Flash_arc,financebench_id_10285,Boeing,extraction,True,False,12645.0,12645.0,True,True,1,1,True,1,0,False,,243,1.5990281105041504
+DeepSeek-V4.1-Flash_arc,financebench_id_06247,Walmart,calculation,True,False,42.69,42.69,True,True,5,5,True,5,0,True,True,1363,7.778684854507446
+DeepSeek-V4.1-Flash_arc,financebench_id_03282,Netflix,extraction,True,False,5466.312,5466.0,True,True,1,1,True,1,0,True,True,331,2.109084129333496
+DeepSeek-V4.1-Flash_arc,financebench_id_04209,Costco,extraction,True,False,59268.0,59268.0,True,True,1,1,True,1,0,False,,246,1.6716971397399902
+DeepSeek-V4.1-Flash_arc,financebench_id_06741,Walmart,calculation,True,False,6.2,6.2,True,True,9,9,True,9,0,True,True,2332,12.974153995513916
+GLM-5.3-thinking-high_arc,financebench_id_04735,Adobe,calculation,True,False,0.66,0.66,True,True,2,2,True,2,0,True,True,318,7.8779919147491455
+GLM-5.3-thinking-high_arc,financebench_id_02987,Activision Blizzard,calculation,True,False,24.26,24.26,True,True,3,3,True,3,0,True,True,405,9.758681058883667
+GLM-5.3-thinking-high_arc,financebench_id_07966,Activision Blizzard,calculation,True,False,1.9,1.9,True,True,6,6,True,6,0,True,True,636,14.773753643035889
+GLM-5.3-thinking-high_arc,financebench_id_03856,Adobe,calculation,True,False,0.83,0.83,True,True,2,2,True,2,0,True,True,325,7.197423934936523
+GLM-5.3-thinking-high_arc,financebench_id_07507,Adobe,calculation,True,False,65.4,65.4,True,True,2,2,True,2,0,True,True,410,8.520941019058228
+GLM-5.3-thinking-high_arc,financebench_id_10420,AES Corporation,calculation,True,False,-1.42,-0.02,False,False,3,2,False,3,0,True,True,539,12.62519097328186
+GLM-5.3-thinking-high_arc,financebench_id_08135,Amazon,calculation,True,False,30.8,30.8,True,True,2,2,True,2,0,True,True,274,6.347913026809692
+GLM-5.3-thinking-high_arc,financebench_id_06655,Amazon,calculation,True,False,93.86,93.86,True,True,5,5,True,5,0,True,True,676,14.562009811401367
+GLM-5.3-thinking-high_arc,financebench_id_03069,AMD,calculation,True,False,4.18,4.2,True,True,2,2,True,2,0,True,True,299,7.317501068115234
+GLM-5.3-thinking-high_arc,financebench_id_04254,American Water Works,calculation,True,False,1832.0,1832.0,True,True,2,2,True,2,0,True,True,273,6.15581202507019
+GLM-5.3-thinking-high_arc,financebench_id_04660,Block,calculation,True,False,1.73,1.73,True,True,2,2,True,2,0,True,True,290,6.7821362018585205
+GLM-5.3-thinking-high_arc,financebench_id_03838,Block,calculation,True,False,101.5,101.5,True,True,2,2,True,2,0,True,True,350,7.912987947463989
+GLM-5.3-thinking-high_arc,financebench_id_02608,Best Buy,calculation,True,False,2.8,2.8,True,True,6,6,True,6,0,True,True,808,16.975970029830933
+GLM-5.3-thinking-high_arc,financebench_id_06272,Coca-Cola,calculation,True,False,0.8,0.8,True,True,2,2,True,2,0,True,True,264,6.024857997894287
+GLM-5.3-thinking-high_arc,financebench_id_09724,Coca-Cola,calculation,True,False,39.73,39.7,True,True,2,2,True,2,0,True,True,320,7.678302049636841
+GLM-5.3-thinking-high_arc,financebench_id_03473,Coca-Cola,calculation,True,False,1.43,0.01,False,True,3,3,True,3,0,True,True,588,13.568721294403076
+GLM-5.3-thinking-high_arc,financebench_id_10130,Corning,calculation,True,False,63.86,63.86,True,True,5,5,True,5,0,True,True,682,14.31414794921875
+GLM-5.3-thinking-high_arc,financebench_id_05915,CVS Health,calculation,True,False,17.98,17.98,True,True,3,3,True,3,0,True,True,423,9.234968662261963
+GLM-5.3-thinking-high_arc,financebench_id_02981,Corning,calculation,True,False,10.3,10.3,True,True,6,6,True,6,0,True,True,750,16.07541513442993
+GLM-5.3-thinking-high_arc,financebench_id_03471,General Mills,calculation,True,False,0.68,0.68,True,True,2,2,True,2,0,True,True,322,7.584820985794067
+GLM-5.3-thinking-high_arc,financebench_id_04854,General Mills,calculation,True,False,3215.4,3215.0,True,True,2,2,True,2,0,True,True,257,5.718362808227539
+GLM-5.3-thinking-high_arc,financebench_id_10136,General Mills,calculation,True,False,0.54,0.54,True,True,2,2,True,2,0,True,True,380,8.872412919998169
+GLM-5.3-thinking-high_arc,financebench_id_10499,Kraft Heinz,calculation,True,False,6.25,6.25,True,True,3,3,True,3,0,True,True,412,9.636080026626587
+GLM-5.3-thinking-high_arc,financebench_id_04412,Lockheed Martin,calculation,True,False,1.33,1.33,True,True,3,3,True,3,0,True,True,404,9.410407066345215
+GLM-5.3-thinking-high_arc,financebench_id_03031,Lockheed Martin,calculation,True,False,5818.0,5818.0,True,True,2,2,True,2,0,True,True,394,9.090727090835571
+GLM-5.3-thinking-high_arc,financebench_id_03718,Lockheed Martin,calculation,True,False,0.4,0.4,True,True,2,2,True,2,0,True,True,363,12.305549144744873
+GLM-5.3-thinking-high_arc,financebench_id_04103,General Mills,calculation,True,False,-3.7,-3.7,True,True,8,8,True,8,0,True,True,1697,41.51941108703613
+GLM-5.3-thinking-high_arc,financebench_id_03849,MGM Resorts,calculation,True,False,7.9,7.9,True,True,6,6,True,6,0,True,True,957,26.173042058944702
+GLM-5.3-thinking-high_arc,financebench_id_04458,Netflix,calculation,True,False,5.43,5.4,True,True,3,3,True,3,0,True,True,705,17.818984270095825
+GLM-5.3-thinking-high_arc,financebench_id_04080,Nike,calculation,True,False,3.46,3.46,True,True,3,3,True,3,0,True,True,370,9.149449110031128
+GLM-5.3-thinking-high_arc,financebench_id_03620,PepsiCo,calculation,True,False,9068.0,9068.0,True,True,3,3,True,3,0,True,True,412,10.147915124893188
+GLM-5.3-thinking-high_arc,financebench_id_04481,PepsiCo,calculation,True,False,16.52,16.5,True,True,3,3,True,3,0,True,True,430,10.79634690284729
+GLM-5.3-thinking-high_arc,financebench_id_04302,Nike,calculation,True,False,55.1,55.1,True,True,6,6,True,6,0,True,True,1072,26.54330325126648
+GLM-5.3-thinking-high_arc,financebench_id_04784,Walmart,calculation,True,False,0.2,0.2,True,True,4,4,True,4,0,True,True,449,10.991192102432251
+GLM-5.3-thinking-high_arc,financebench_id_06247,Walmart,calculation,True,False,42.69,42.69,True,True,5,5,True,5,0,True,True,695,16.956014156341553
+GLM-5.3-thinking-high_arc,financebench_id_10285,Boeing,extraction,True,False,12645.0,12645.0,True,True,1,1,True,1,0,False,,242,5.9981849193573
+GLM-5.3-thinking-high_arc,financebench_id_04209,Costco,extraction,True,False,59268.0,59268.0,True,True,1,1,True,1,0,False,,160,4.1457438468933105
+GLM-5.3-thinking-high_arc,financebench_id_03282,Netflix,extraction,True,False,5466.312,5466.0,True,True,1,1,True,1,0,True,True,312,7.452203035354614
+GLM-5.3-thinking-high_arc,financebench_id_06741,Walmart,calculation,True,False,6.2,6.2,True,True,9,9,True,9,0,True,True,1045,23.59176015853882
+gpt-oss-120b-thinking-high_arc,financebench_id_07966,Activision Blizzard,calculation,True,False,1.9,1.9,True,True,6,6,True,6,0,True,True,1515,13.858312845230103
+gpt-oss-120b-thinking-high_arc,financebench_id_02987,Activision Blizzard,calculation,True,False,24.26,24.26,True,True,3,3,True,3,0,True,True,1525,13.899165868759155
+gpt-oss-120b-thinking-high_arc,financebench_id_04735,Adobe,calculation,True,False,0.66,0.66,True,True,2,2,True,2,0,True,True,2392,21.544750928878784
+gpt-oss-120b-thinking-high_arc,financebench_id_07507,Adobe,calculation,True,False,65.4,65.4,True,True,2,2,True,2,0,True,True,820,7.964763879776001
+gpt-oss-120b-thinking-high_arc,financebench_id_10420,AES Corporation,calculation,True,False,-1.53,-0.02,False,True,3,3,True,3,0,True,True,1148,11.044662952423096
+gpt-oss-120b-thinking-high_arc,financebench_id_03856,Adobe,calculation,True,False,0.83,0.83,True,True,2,2,True,2,0,True,True,1286,12.400658130645752
+gpt-oss-120b-thinking-high_arc,financebench_id_08135,Amazon,calculation,True,False,30.8,30.8,True,True,2,2,True,2,0,True,True,1905,17.939974069595337
+gpt-oss-120b-thinking-high_arc,financebench_id_03069,AMD,calculation,True,False,4.18,4.2,True,True,2,2,True,2,0,True,True,2330,22.98974585533142
+gpt-oss-120b-thinking-high_arc,financebench_id_06655,Amazon,calculation,True,False,93.86,93.86,True,True,5,5,True,5,0,True,True,3551,34.75204682350159
+gpt-oss-120b-thinking-high_arc,financebench_id_04254,American Water Works,calculation,True,False,1832.0,1832.0,True,True,2,2,True,2,0,True,True,876,9.470481872558594
+gpt-oss-120b-thinking-high_arc,financebench_id_03838,Block,calculation,True,False,101.5,101.5,True,True,2,2,True,2,0,True,True,2923,27.442111253738403
+gpt-oss-120b-thinking-high_arc,financebench_id_02608,Best Buy,calculation,True,False,2.8,2.8,True,True,6,6,True,6,0,True,True,3911,37.775386810302734
+gpt-oss-120b-thinking-high_arc,financebench_id_03473,Coca-Cola,calculation,True,False,1.46,0.01,False,True,3,2,False,3,0,True,True,3128,30.595868825912476
+gpt-oss-120b-thinking-high_arc,financebench_id_04660,Block,calculation,False,True,,1.73,False,False,2,0,False,0,0,False,,6000,58.465702295303345
+gpt-oss-120b-thinking-high_arc,financebench_id_06272,Coca-Cola,calculation,True,False,79.82,0.8,False,True,2,2,True,2,0,True,True,2523,25.05353093147278
+gpt-oss-120b-thinking-high_arc,financebench_id_10130,Corning,calculation,True,False,63.86,63.86,True,True,5,5,True,5,0,True,True,2304,23.042922973632812
+gpt-oss-120b-thinking-high_arc,financebench_id_05915,CVS Health,calculation,True,False,17.98,17.98,True,True,3,3,True,3,0,True,True,994,10.057284116744995
+gpt-oss-120b-thinking-high_arc,financebench_id_02981,Corning,calculation,True,False,10.3,10.3,True,True,6,6,True,6,0,True,True,2164,21.208245038986206
+gpt-oss-120b-thinking-high_arc,financebench_id_09724,Coca-Cola,calculation,True,False,39.73,39.7,True,True,2,2,True,2,0,True,True,5633,56.1279182434082
+gpt-oss-120b-thinking-high_arc,financebench_id_04854,General Mills,calculation,True,False,3215.4,3215.0,True,True,2,2,True,2,0,True,True,909,9.001393795013428
+gpt-oss-120b-thinking-high_arc,financebench_id_03471,General Mills,calculation,True,False,0.68,0.68,True,True,2,2,True,2,0,True,True,1572,15.26441502571106
+gpt-oss-120b-thinking-high_arc,financebench_id_10136,General Mills,calculation,True,False,0.54,0.54,True,True,2,2,True,2,0,True,True,1379,14.522924900054932
+gpt-oss-120b-thinking-high_arc,financebench_id_10499,Kraft Heinz,calculation,True,False,6.25,6.25,True,True,3,3,True,3,0,True,True,1195,12.956358909606934
+gpt-oss-120b-thinking-high_arc,financebench_id_03031,Lockheed Martin,calculation,True,False,5818.0,5818.0,True,True,2,2,True,2,0,True,True,795,8.09285306930542
+gpt-oss-120b-thinking-high_arc,financebench_id_04412,Lockheed Martin,calculation,True,False,1.33,1.33,True,True,3,3,True,3,0,True,True,1557,16.672786951065063
+gpt-oss-120b-thinking-high_arc,financebench_id_04103,General Mills,calculation,False,True,,-3.7,False,False,8,0,False,0,0,False,,6000,61.35909295082092
+gpt-oss-120b-thinking-high_arc,financebench_id_03718,Lockheed Martin,calculation,True,False,0.4,0.4,True,True,2,2,True,2,0,True,True,4931,50.453415870666504
+gpt-oss-120b-thinking-high_arc,financebench_id_04302,Nike,calculation,True,False,55.1,55.1,True,True,6,6,True,6,0,True,True,2622,26.267646074295044
+gpt-oss-120b-thinking-high_arc,financebench_id_03849,MGM Resorts,calculation,False,True,,7.9,False,False,6,0,False,0,0,False,,6000,61.829792976379395
+gpt-oss-120b-thinking-high_arc,financebench_id_04458,Netflix,calculation,True,False,56.83,5.4,False,False,3,3,True,5,0,True,True,4489,46.598042726516724
+gpt-oss-120b-thinking-high_arc,financebench_id_04080,Nike,calculation,True,False,3.46,3.46,True,True,3,3,True,3,0,True,True,1704,18.219730854034424
+gpt-oss-120b-thinking-high_arc,financebench_id_06247,Walmart,calculation,True,False,42.69,42.69,True,True,5,5,True,5,0,True,True,2338,24.845484972000122
+gpt-oss-120b-thinking-high_arc,financebench_id_04481,PepsiCo,calculation,True,False,16.5235,16.5,True,True,3,3,True,3,0,True,True,3115,32.67799401283264
+gpt-oss-120b-thinking-high_arc,financebench_id_03620,PepsiCo,calculation,True,False,9068.0,9068.0,True,True,3,3,True,3,0,True,True,4274,43.962950706481934
+gpt-oss-120b-thinking-high_arc,financebench_id_10285,Boeing,extraction,True,False,12645.0,12645.0,True,True,1,1,True,1,0,False,,698,7.074554920196533
+gpt-oss-120b-thinking-high_arc,financebench_id_06741,Walmart,calculation,True,False,6.2,6.2,True,True,9,9,True,9,0,True,True,2473,24.803629159927368
+gpt-oss-120b-thinking-high_arc,financebench_id_03282,Netflix,extraction,True,False,5466.312,5466.0,True,True,1,1,True,1,0,True,True,1186,11.853070974349976
+gpt-oss-120b-thinking-high_arc,financebench_id_04209,Costco,extraction,True,False,59268.0,59268.0,True,True,1,1,True,1,0,False,,626,6.3837502002716064
+gpt-oss-120b-thinking-high_arc,financebench_id_04784,Walmart,calculation,False,True,,0.2,False,False,4,0,False,0,0,False,,6000,62.66812205314636
+gpt-oss-120b-thinking-low_arc,financebench_id_07507,Adobe,calculation,True,False,65.4,65.4,True,True,2,2,True,2,0,True,True,449,5.953115940093994
+gpt-oss-120b-thinking-low_arc,financebench_id_04735,Adobe,calculation,True,False,0.66,0.66,True,True,2,2,True,2,0,True,True,450,6.081856966018677
+gpt-oss-120b-thinking-low_arc,financebench_id_02987,Activision Blizzard,calculation,True,False,24.26,24.26,True,True,3,3,True,3,0,True,True,544,6.914301872253418
+gpt-oss-120b-thinking-low_arc,financebench_id_07966,Activision Blizzard,calculation,True,False,1.9,1.9,True,True,6,6,True,6,0,True,True,832,9.727223873138428
+gpt-oss-120b-thinking-low_arc,financebench_id_03856,Adobe,calculation,True,False,0.83,0.83,True,True,2,2,True,2,0,True,True,399,4.080587148666382
+gpt-oss-120b-thinking-low_arc,financebench_id_10420,AES Corporation,calculation,True,False,-1.53,-0.02,False,True,3,3,True,3,0,True,True,711,7.022404909133911
+gpt-oss-120b-thinking-low_arc,financebench_id_03069,AMD,calculation,True,False,4.182,4.2,True,True,2,2,True,2,0,True,True,398,3.8957061767578125
+gpt-oss-120b-thinking-low_arc,financebench_id_08135,Amazon,calculation,True,False,30.8,30.8,True,True,2,2,True,2,0,True,True,463,4.524959087371826
+gpt-oss-120b-thinking-low_arc,financebench_id_06655,Amazon,calculation,True,False,93.86,93.86,True,True,5,5,True,5,0,True,True,1082,10.477114915847778
+gpt-oss-120b-thinking-low_arc,financebench_id_04254,American Water Works,calculation,True,False,1832.0,1832.0,True,True,2,2,True,2,0,True,True,324,3.158642053604126
+gpt-oss-120b-thinking-low_arc,financebench_id_04660,Block,calculation,True,False,1.73,1.73,True,True,2,2,True,2,0,True,True,424,4.2057108879089355
+gpt-oss-120b-thinking-low_arc,financebench_id_03838,Block,calculation,True,False,101.5,101.5,True,True,2,2,True,2,0,True,True,469,4.763117074966431
+gpt-oss-120b-thinking-low_arc,financebench_id_02608,Best Buy,calculation,True,False,2.8,2.8,True,True,6,6,True,6,0,True,True,873,8.623702049255371
+gpt-oss-120b-thinking-low_arc,financebench_id_09724,Coca-Cola,calculation,True,False,39.75,39.7,True,True,2,2,True,2,0,True,True,420,4.179796934127808
+gpt-oss-120b-thinking-low_arc,financebench_id_06272,Coca-Cola,calculation,True,False,0.8,0.8,True,True,2,2,True,2,0,True,True,488,4.850038051605225
+gpt-oss-120b-thinking-low_arc,financebench_id_03473,Coca-Cola,calculation,True,False,1.47,0.01,False,True,3,2,False,3,0,True,True,596,5.935788869857788
+gpt-oss-120b-thinking-low_arc,financebench_id_05915,CVS Health,calculation,True,False,17.98,17.98,True,True,3,3,True,3,0,True,True,630,6.070936679840088
+gpt-oss-120b-thinking-low_arc,financebench_id_02981,Corning,calculation,True,False,10.3,10.3,True,True,6,6,True,6,0,True,True,772,7.575557708740234
+gpt-oss-120b-thinking-low_arc,financebench_id_10130,Corning,calculation,True,False,63.88,63.86,True,True,5,5,True,5,0,True,True,928,9.327855110168457
+gpt-oss-120b-thinking-low_arc,financebench_id_04854,General Mills,calculation,True,False,3215.4,3215.0,True,True,2,2,True,2,0,True,True,369,3.827845811843872
+gpt-oss-120b-thinking-low_arc,financebench_id_03471,General Mills,calculation,True,False,0.68,0.68,True,True,2,2,True,2,0,True,True,429,4.444069862365723
+gpt-oss-120b-thinking-low_arc,financebench_id_10136,General Mills,calculation,True,False,0.54,0.54,True,True,2,2,True,2,0,True,True,427,4.391324996948242
+gpt-oss-120b-thinking-low_arc,financebench_id_03031,Lockheed Martin,calculation,True,False,5818.0,5818.0,True,True,2,2,True,2,0,True,True,301,2.8156750202178955
+gpt-oss-120b-thinking-low_arc,financebench_id_10499,Kraft Heinz,calculation,True,False,6.25,6.25,True,True,3,3,True,3,0,True,True,536,5.1473798751831055
+gpt-oss-120b-thinking-low_arc,financebench_id_04412,Lockheed Martin,calculation,True,False,1.33,1.33,True,True,3,3,True,3,0,True,True,534,5.170048952102661
+gpt-oss-120b-thinking-low_arc,financebench_id_04103,General Mills,calculation,True,False,-3.64,-3.7,False,False,8,8,True,8,0,True,False,1678,16.716012001037598
+gpt-oss-120b-thinking-low_arc,financebench_id_03718,Lockheed Martin,calculation,True,False,0.4,0.4,True,True,2,2,True,2,0,True,True,478,4.981774091720581
+gpt-oss-120b-thinking-low_arc,financebench_id_03849,MGM Resorts,calculation,True,False,7.9,7.9,True,True,6,6,True,6,0,True,True,1092,11.026424169540405
+gpt-oss-120b-thinking-low_arc,financebench_id_04080,Nike,calculation,True,False,3.46,3.46,True,True,3,3,True,3,0,True,True,611,6.0854811668396
+gpt-oss-120b-thinking-low_arc,financebench_id_04458,Netflix,calculation,True,False,0.5685,5.4,False,False,3,3,True,5,0,True,True,853,8.527724027633667
+gpt-oss-120b-thinking-low_arc,financebench_id_04302,Nike,calculation,True,False,55.1,55.1,True,True,6,6,True,6,0,True,True,914,9.249639987945557
+gpt-oss-120b-thinking-low_arc,financebench_id_04481,PepsiCo,calculation,True,False,0.1652,16.5,False,True,3,3,True,3,0,True,True,501,5.369570970535278
+gpt-oss-120b-thinking-low_arc,financebench_id_03620,PepsiCo,calculation,True,False,9068.0,9068.0,True,True,3,3,True,3,0,True,True,736,7.899336814880371
+gpt-oss-120b-thinking-low_arc,financebench_id_10285,Boeing,extraction,True,False,12645.0,12645.0,True,True,1,1,True,1,0,False,,249,3.1619420051574707
+gpt-oss-120b-thinking-low_arc,financebench_id_04784,Walmart,calculation,True,False,0.2,0.2,True,True,4,4,True,4,0,True,True,660,8.292827844619751
+gpt-oss-120b-thinking-low_arc,financebench_id_03282,Netflix,extraction,True,False,5466.312,5466.0,True,True,1,1,True,1,0,True,True,264,2.90632700920105
+gpt-oss-120b-thinking-low_arc,financebench_id_04209,Costco,extraction,True,False,59268.0,59268.0,True,True,1,1,True,1,0,False,,248,2.6886072158813477
+gpt-oss-120b-thinking-low_arc,financebench_id_06247,Walmart,calculation,True,False,42.69,42.69,True,True,5,5,True,5,0,True,True,1101,12.806647777557373
+gpt-oss-120b-thinking-low_arc,financebench_id_06741,Walmart,calculation,True,False,6.2,6.2,True,True,9,9,True,9,0,False,,1162,13.249345064163208

@@ -1,0 +1,6 @@
+run,questions,parse_rate,answer_accuracy,answer_accuracy_any_scale,operand_grounding,hallucination_rate,arith_checkable_rate,arith_consistency,right_answer_wrong_numbers,wrong_answer_right_numbers,mean_completion_tokens,mean_duration_s
+DeepSeek-V4.1-Flash-thinking-low_arc,39,1.0,0.949,0.974,0.984,0.0,0.949,1.0,0.0,0.0,733.513,4.771
+DeepSeek-V4.1-Flash_arc,39,1.0,0.923,0.974,0.984,0.0,0.949,1.0,0.0,0.026,940.231,6.869
+GLM-5.3-thinking-high_arc,39,1.0,0.949,0.974,0.992,0.0,0.949,1.0,0.0,0.026,505.333,11.99
+gpt-oss-120b-thinking-high_arc,39,0.897,0.795,0.872,0.837,0.0,0.846,1.0,0.0,0.077,2584.385,25.927
+gpt-oss-120b-thinking-low_arc,39,1.0,0.872,0.949,0.992,0.0,0.923,0.972,0.0,0.103,625.513,6.567
