@@ -37,9 +37,10 @@ Every run uses the same prompt, temperature 0, seed 42, and `max_tokens` 6,000 (
 ## Evaluate and plot
 
 ```bash
-python src/evaluate.py     # writes results/scores.csv and results/summary.csv
-python src/visualize.py    # writes the PNGs in figures/
-python -m pytest -q tests  # tests for the scoring functions
+python src/evaluate.py            # writes results/scores.csv and results/summary.csv
+python src/visualize.py           # writes the PNGs in figures/
+python src/perturbation_check.py  # checks the grounding test actually fires
+python -m pytest -q tests         # tests for the scoring functions
 ```
 
 - `results/scores.csv`: one row per question per run, with every label below.
@@ -76,7 +77,7 @@ Runs from 2026-12-01 on VT ARC, 39 scored questions each.
 
 What stands out:
 
-- **No model hallucinated an operand, and no model got a right answer from wrong numbers.** With the evidence passage in the prompt, every model copied its numbers from it. To check the hallucination test isn't just lenient: when the models' real operands are shifted by 2–5%, it flags 83% of them.
+- **No model hallucinated an operand, and no model got a right answer from wrong numbers.** With the evidence passage in the prompt, every model copied its numbers from it. A rate of 0.0% cannot by itself tell a strict test from a lenient one, so `src/perturbation_check.py` shifts all 629 reported operands by a random 2–5% and re-runs the same grounding test: it flags 82.6% of them on average over 20 seeds (range 80.1–86.5%), against 0.0% unperturbed. The ones it misses are shifted values that land within tolerance of another number in the same evidence passage, which bounds how sensitive this measure can be on short passages.
 - **Most wrong answers are scale mix-ups, not wrong numbers.** The model gives a percent where the reference expects a ratio, or the reverse (for example 79.82 for 0.80). `answer_accuracy_any_scale` counts these as correct. The remaining misses come from choosing different line items (for example, gpt-oss added content amortization into Netflix's "D&A") or from running out of tokens.
 - **gpt-oss-120b does worse at high reasoning effort than at low.** At high effort, 4 of its 39 scored answers used up the 6,000-token limit before writing the answer, and each of those counts as wrong.
 - **GLM-5.3 and DeepSeek-V4.1-Flash are close.** They differ by one question, which is within noise at this sample size.
